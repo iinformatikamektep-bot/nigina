@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mening Yangi Yil Sahifam</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background: linear-gradient(135deg, #0d3b2e, #1a5c45);
+            color: #ffffff;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            overflow-x: hidden;
+        }
+
+        /* Tepada bayram chiroqlari */
+        .lights {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            display: flex;
+            justify-content: space-around;
+            z-index: 3;
+            padding: 6px 0;
+        }
+
+        .light {
+            width: 14px;
+            height: 22px;
+            border-radius: 50%;
+            animation: blink 1.4s infinite alternate;
+        }
+
+        .light:nth-child(odd) { background: #ff4747; box-shadow: 0 0 12px #ff4747; }
+        .light:nth-child(even) { background: #ffd700; box-shadow: 0 0 12px #ffd700; animation-delay: 0.7s; }
+
+        @keyframes blink {
+            from { opacity: 0.4; transform: scale(0.9); }
+            to { opacity: 1; transform: scale(1.1); }
+        }
+
+        /* Asosiy karta */
+        .profile-card {
+            background: rgba(255, 255, 255, 0.1);
+            backdrop-filter: blur(12px);
+            border: 3px solid #ffd700;
+            border-radius: 24px;
+            padding: 30px;
+            max-width: 560px;
+            width: 100%;
+            box-shadow: 0 20px 50px rgba(0, 0, 0, 0.5);
+            z-index: 2;
+            text-align: center;
+        }
+
+        .badge {
+            background: #ffd700;
+            color: #0d3b2e;
+            font-weight: bold;
+            padding: 6px 18px;
+            border-radius: 20px;
+            display: inline-block;
+            font-size: 14px;
+            margin-bottom: 12px;
+        }
+
+        h1 {
+            color: #ffffff;
+            font-size: 28px;
+            margin-bottom: 8px;
+            text-shadow: 2px 2px 5px rgba(0, 0, 0, 0.5);
+        }
+
+        .subtitle {
+            color: #c8ebd9;
+            font-size: 16px;
+            margin-bottom: 22px;
+        }
+
+        /* Savol-javob bloklari */
+        .qa-list {
+            text-align: left;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            margin-bottom: 22px;
+        }
+
+        .qa-item {
+            background: rgba(0, 0, 0, 0.25);
+            border-left: 4px solid #ff4747;
+            padding: 12px 16px;
+            border-radius: 10px;
+        }
+
+        .question {
+            font-size: 14px;
+            color: #ffd700;
+            font-weight: bold;
+            margin-bottom: 4px;
+        }
+
+        .answer {
+            font-size: 16px;
+            color: #ffffff;
+        }
+
+        /* Tabrik tugmasi */
+        .wish-btn {
+            background: #ff4747;
+            color: white;
+            border: none;
+            padding: 13px 26px;
+            font-size: 17px;
+            font-weight: bold;
+            border-radius: 12px;
+            cursor: pointer;
+            transition: 0.3s;
+            box-shadow: 0 5px 15px rgba(255, 71, 71, 0.4);
+        }
+
+        .wish-btn:hover {
+            background: #e63939;
+            transform: scale(1.05);
+        }
+
+        #wish-message {
+            margin-top: 15px;
+            font-size: 17px;
+            font-weight: bold;
+            color: #ffd700;
+            min-height: 24px;
+        }
+
+        /* Qor yog'ishi */
+        .snow {
+            position: fixed;
+            top: -20px;
+            color: white;
+            user-select: none;
+            pointer-events: none;
+            z-index: 1;
+            animation: fall linear infinite;
+        }
+
+        @keyframes fall {
+            to { transform: translateY(105vh) rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="lights" id="lights"></div>
+
+    <div class="profile-card">
+        <div class="badge">❄️ 8-sinf o'quvchisining shaxsiy sayti</div>
+       
+        <!-- 1. O'QUVCHI O'Z ISMINI YOZADI -->
+        <h1>Salom, men [Ismingizni yozing]!</h1>
+        <p class="subtitle">Mening qiziqishlarim va Yangi yil orzularim sahifasiga xush kelibsiz!</p>
+
+        <div class="qa-list">
+            <!-- 2. SAVOL-JAVOBLARNI O'QUVCHI O'ZIGA MOSLAB O'ZGARTIRADI -->
+            <div class="qa-item">
+                <div class="question">🎁 Yangi yilda qanday sovg'a kutmoqdasiz?</div>
+                <div class="answer">yangi kompyuter</div>
+            </div>
+
+            <div class="qa-item">
+                <div class="question">🍽️ Yangi yil deganda ko'z oldingizga qaysi taom keladi?</div>
+                <div class="answer">Oliviya salati</div>
+            </div>
+
+            <div class="qa-item">
+                <div class="question">🎬 Sevimli qishki film yoki multfilmingiz?</div>
+                <div class="answer">Uyda yolg'iz (Home Alone)</div>
+            </div>
+
+            <div class="qa-item">
+                <div class="question">🚀 2027-yildagi eng katta maqsadingiz nima?</div>
+                <div class="answer"> Dasturlashni mukammal o'rganish </div>
+            </div>
+        </div>
+
+        <button class="wish-btn" onclick="showWish()">🎉 Bayram tabrigini ochish</button>
+        <div id="wish-message"></div>
+    </div>
+
+    <script>
+        // Bayram chiroqlari
+        const lightsBox = document.getElementById('lights');
+        for (let i = 0; i < 18; i++) {
+            const bulb = document.createElement('div');
+            bulb.className = 'light';
+            lightsBox.appendChild(bulb);
+        }
+
+        // Qor yog'ish effekti
+        for (let i = 0; i < 35; i++) {
+            const snow = document.createElement('div');
+            snow.className = 'snow';
+            snow.innerText = '❄';
+            snow.style.left = Math.random() * 100 + 'vw';
+            snow.style.fontSize = (Math.random() * 14 + 10) + 'px';
+            snow.style.opacity = Math.random() * 0.8 + 0.2;
+            snow.style.animationDuration = (Math.random() * 4 + 3) + 's';
+            document.body.appendChild(snow);
+        }
+
+        // Tugma bosilganda chiqadigan tabrik
+        function showWish() {
+            document.getElementById('wish-message').innerText =
+                "✨ Kirib kelayotgan Yangi yil barchamizga baxt, omad va yangi bilimlar olib kelsin! ✨";
+        }
+    </script>
+
+</body>
+</html>
